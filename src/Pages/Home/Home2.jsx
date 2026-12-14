@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Container, Row, Col, Carousel } from "react-bootstrap";
-import { AiFillGithub } from "react-icons/ai";
+import { AiFillGithub, AiFillYoutube } from "react-icons/ai";
 import { FaLinkedinIn } from "react-icons/fa";
 import { ImPointRight } from "react-icons/im";
 import fintech from "../../Assets/Industries/fintech.png";
@@ -142,6 +142,16 @@ function Home2() {
             <p>
               Feel free to <span className="purple">connect </span>with me
             </p>
+            <p className="home-channel-note">
+              I also publish faceless technical videos on{" "}
+              <a
+                href="https://www.youtube.com/@ScalingTechSystems"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Scaling Tech Systems
+              </a>
+            </p>
             <ul className="home-about-social-links">
               <li className="social-icons">
                 <a
@@ -159,6 +169,16 @@ function Home2() {
                   rel="noreferrer"
                   className="icon-colour home-social-icons">
                   <FaLinkedinIn />
+                </a>
+              </li>
+              <li className="social-icons">
+                <a
+                  href="https://www.youtube.com/@ScalingTechSystems"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="icon-colour home-social-icons"
+                  aria-label="Scaling Tech Systems on YouTube">
+                  <AiFillYoutube />
                 </a>
               </li>
             </ul>

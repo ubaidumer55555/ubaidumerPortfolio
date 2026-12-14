@@ -26,12 +26,24 @@ function AboutCard() {
               <ImPointRight /> Playing Games
             </li>
             <li className="about-activity">
-              <ImPointRight /> Writing Tech Blogs
+              <ImPointRight /> Writing tech blogs and videos
             </li>
             <li className="about-activity">
               <ImPointRight /> Learning New Tech
             </li>
           </ul>
+
+          <p className="about-channel">
+            I also publish faceless videos on technical topics including system
+            design, databases, and how production systems behave on{" "}
+            <a
+              href="https://www.youtube.com/@ScalingTechSystems"
+              target="_blank"
+              rel="noreferrer">
+              Scaling Tech Systems
+            </a>
+            .
+          </p>
 
           <p style={{ color: "rgb(155 126 172)" }}>"Let's Code it out!" </p>
           <footer className="blockquote-footer">Ubaid Umer</footer>

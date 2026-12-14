@@ -1257,6 +1257,36 @@ button:focus {
   padding-left: 1px !important;
 }
 
+.about-channel,
+.home-channel-note {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0.85rem 0 1.1rem;
+}
+
+.about-channel {
+  text-align: left;
+}
+
+.home-channel-note {
+  margin-top: 0.15rem;
+  margin-bottom: 0.85rem;
+}
+
+.about-channel a,
+.home-channel-note a {
+  color: var(--imp-text-color);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.about-channel a:hover,
+.home-channel-note a:hover {
+  color: #e4b5ff;
+  text-decoration: underline;
+}
+
 @media (max-width: 767px) {
   .about-img {
     padding-top: 0 !important;
