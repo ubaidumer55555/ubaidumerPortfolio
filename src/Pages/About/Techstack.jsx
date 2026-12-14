@@ -15,6 +15,10 @@ import {
   SiExpress,
   SiNestjs,
   SiRedis,
+  SiHtml5,
+  SiRedux,
+  SiSocketdotio,
+  SiNginx,
 } from "react-icons/si";
 import { TbBrandTypescript } from "react-icons/tb";
 import { FaAws } from "react-icons/fa";
@@ -23,18 +27,22 @@ import TechIconCard from "../../Components/TechIconCard";
 const skills = [
   { name: "JavaScript", icon: DiJavascript1 },
   { name: "TypeScript", icon: TbBrandTypescript },
+  { name: "HTML5", icon: SiHtml5 },
+  { name: "React", icon: DiReact },
+  { name: "Next.js", icon: SiNextdotjs },
+  { name: "Redux", icon: SiRedux },
   { name: "Node.js", icon: DiNodejs },
   { name: "Express.js", icon: SiExpress },
   { name: "NestJS", icon: SiNestjs },
-  { name: "React", icon: DiReact },
-  { name: "Next.js", icon: SiNextdotjs },
-  { name: "Git", icon: DiGit },
+  { name: "Socket.io", icon: SiSocketdotio },
   { name: "MongoDB", icon: DiMongodb },
-  { name: "Firebase", icon: SiFirebase },
-  { name: "Redis", icon: SiRedis },
   { name: "PostgreSQL", icon: SiPostgresql },
+  { name: "Redis", icon: SiRedis },
+  { name: "Firebase", icon: SiFirebase },
   { name: "AWS", icon: FaAws },
   { name: "Docker", icon: SiDocker },
+  { name: "Nginx", icon: SiNginx },
+  { name: "Git", icon: DiGit },
 ];
 
 function Techstack() {
