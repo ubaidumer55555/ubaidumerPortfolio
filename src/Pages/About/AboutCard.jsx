@@ -11,7 +11,8 @@ function AboutCard() {
             Hi Everyone, I am <span className="purple">Ubaid Umer </span>
             from <span className="purple"> Lahore, Pakistan.</span>
             <br />
-            Senior Software Engineer and team lead with hands-on experience in
+            Senior Software Engineer and team lead with{" "}
+            <span className="purple">6+ years</span> of hands-on experience in
             managing <span className="purple">projects</span> and{" "}
             <span className="purple">engineering </span>
             teams.
